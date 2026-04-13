@@ -1,0 +1,21 @@
+{
+  "name": "browser-motion-proof",
+  "version": "1.0.0",
+  "description": "Record short browser videos (WebM) with Playwright so agents can verify motion, scrolling, and CSS animations when a static snapshot is not enough.",
+  "author": {
+    "name": "dadus"
+  },
+  "homepage": "https://github.com/dadus/cursor-browser-motion-plugin",
+  "license": "MIT",
+  "keywords": [
+    "mcp",
+    "playwright",
+    "browser",
+    "video",
+    "webm",
+    "motion",
+    "animation",
+    "testing"
+  ],
+  "repository": "https://github.com/dadus/cursor-browser-motion-plugin"
+}
