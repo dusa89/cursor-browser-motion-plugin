@@ -4,8 +4,6 @@ This plugin adds a small **MCP tool** that opens a web address in Chromium (via 
 
 It also includes a **Skill** so Cursor’s agent knows when to call the tool and how to use the resulting file.
 
-**Maintainers:** the living technical plan (authored by Composer for this repo) is in [`browser-motion-plugin-agent.plan.md`](browser-motion-plugin-agent.plan.md). The file `cursor_browser_motion_plugin_06f865a8.plan.md` is the original handoff copy and can stay for reference.
-
 ### Whole page vs part of the page
 
 The MCP tool can record:
@@ -62,7 +60,7 @@ Some setups resolve paths differently. In that case you can publish the server t
 2. Open **[https://cursor.com/marketplace/publish](https://cursor.com/marketplace/publish)** and submit your repo link.
 3. Cursor reviews plugins manually; follow their checklist (manifest, README, etc.).
 
-Update **`.cursor-plugin/plugin.json`** with your real **`repository`** URL before publishing.
+**`repository`** and **`homepage`** in **`.cursor-plugin/plugin.json`** are set to `https://github.com/dadus/cursor-browser-motion-plugin` — change them if your GitHub URL differs.
 
 ## Security and trust
 
