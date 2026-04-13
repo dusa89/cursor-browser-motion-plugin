@@ -3,9 +3,9 @@
   "version": "1.0.0",
   "description": "Record short browser videos (WebM) with Playwright so agents can verify motion, scrolling, and CSS animations when a static snapshot is not enough.",
   "author": {
-    "name": "dadus"
+    "name": "dusa89"
   },
-  "homepage": "https://github.com/dadus/cursor-browser-motion-plugin",
+  "homepage": "https://github.com/dusa89/cursor-browser-motion-plugin",
   "license": "MIT",
   "keywords": [
     "mcp",
@@ -17,5 +17,5 @@
     "animation",
     "testing"
   ],
-  "repository": "https://github.com/dadus/cursor-browser-motion-plugin"
+  "repository": "https://github.com/dusa89/cursor-browser-motion-plugin"
 }

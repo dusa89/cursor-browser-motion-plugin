@@ -60,7 +60,7 @@ Some setups resolve paths differently. In that case you can publish the server t
 2. Open **[https://cursor.com/marketplace/publish](https://cursor.com/marketplace/publish)** and submit your repo link.
 3. Cursor reviews plugins manually; follow their checklist (manifest, README, etc.).
 
-**`repository`** and **`homepage`** in **`.cursor-plugin/plugin.json`** are set to `https://github.com/dadus/cursor-browser-motion-plugin` — change them if your GitHub URL differs.
+**`repository`** and **`homepage`** in **`.cursor-plugin/plugin.json`** point at `https://github.com/dusa89/cursor-browser-motion-plugin` — change them if you fork or rename the repo.
 
 ## Security and trust
 
